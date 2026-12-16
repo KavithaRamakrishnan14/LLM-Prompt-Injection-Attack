@@ -1,0 +1,5 @@
+Flask>=3.0
+langchain-core>=0.3
+langchain-ollama>=0.2
+pandas>=2.0
+matplotlib>=3.7
